@@ -1,0 +1,23 @@
+E10.2 – Fixed Oxide Charge Variation
+
+The fixed oxide charge was calculated using:
+
+Qf(n) = 10^(10 + 0.69897 × (n − 1) / 52) cm^-2
+
+For n = 08:
+
+Qf = 10^(10 + 0.69897 × (8 − 1) / 52)
+   = 1.241916 × 10^10 cm^-2
+   ≈ 1.242 × 10^10 cm^-2 (rounded)
+
+The extracted values are:
+
+==========================================================================
+| Qf (cm^-2)       | ID,on (mA) | ID,off (mA) | VTH (V) | Vbreakdown (V) |
+| 0 (default)      | 0.3053     | 0.009666    | 0.156   | 0.05379        |
+| 1.242 × 10^10    | 0.2337     | 0.009468    | 0.152   | 0.06083        |
+==========================================================================
+
+ID,on was taken at VDS = 0.4 V and VGS = 1.5 V. ID,off was taken at 
+VDS = 0.4 V and VGS = 0 V. The threshold voltage was obtained from 
+the ID–VGS characteristic, and the breakdown voltage was taken at ID = 1 µA.

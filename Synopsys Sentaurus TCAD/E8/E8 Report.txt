@@ -1,0 +1,10 @@
+Impact Ionization Breakdown Location
+
+The maximum impact ionization was observed at the following position in
+the device:
+
+X = 0.00347656 µm Y = 0.142578 µm Z = 0 µm
+
+The maximum impact ionization value at this location is 7.84811 × 10²⁷
+cm⁻³·s⁻¹. This point indicates the location of the highest impact
+ionization during breakdown.

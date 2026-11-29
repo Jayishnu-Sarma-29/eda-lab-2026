@@ -1,0 +1,1 @@
+Vertex count = 4896

@@ -1,0 +1,6 @@
+Channel Length: ~ 35.85 nm
+Maximum Channel Doping: ≈ 2.71 × 10^18 cm^-3 (at X = 0 µm, Y = 0.125 µm)
+
+Comparison with Figure 1: 
+Expected Channel Length: 30-40 nm
+Expected Peak Doping: 1-5 × 10^18 cm^-3

@@ -1,0 +1,21 @@
+At VGS = 3 V:
+
+No interface refinement: ID(no refinement) = 1.1599725799254 × 10^-3 A
+1 nm interface refinement: ID(1 nm) = 1.1419089849649 × 10^-3 A
+
+                     |ID(1 nm) - ID(no refinement)|
+Percentage change = -------------------------------- × 100
+                           ID(no refinement)
+
+                      |1.1419089849649 - 1.1599725799254|
+                  = =-------------------------------------- × 100
+                                 1.1599725799254
+
+                  = 1.5572432722212814 %
+
+Therefore, the drain current changes by approximately 1.56 %
+when the mesh is changed from no interface refinement to 1 nm interface refinement at VGS = 3 V.
+
+
+Mesh Convergence:
+The 1 nm interface-refined mesh is considered converged because its ID-VGS curve closely overlaps with the no-refinement case, with only a 1.56% change in ID at VGS=3V. The 0.3 nm mesh was unable to converge, as the simulation exceeded the maximum allowed number of iterations without reaching the required convergence criteria.

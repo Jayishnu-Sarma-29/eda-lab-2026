@@ -1,0 +1,7 @@
+E7 – Transfer Characteristic Physics Check
+
+The transfer characteristic was successfully plotted for the default model and for the case with HighFieldSaturation removed. The Enormal-removed simulation did not run successfully, so its curve could not be obtained or included in the three-curve overlay.
+
+The default curve represents the model with the enabled physical effects, including normal-field mobility degradation and high-field velocity saturation. Enormal accounts for the reduction in carrier mobility caused by the electric field perpendicular to the channel, which affects the drain current. HighFieldSaturation accounts for the limitation of carrier velocity at high lateral electric fields; removing it produces a higher drain current, as seen in the plotted curve.
+
+Therefore, the available plot compares only the default and without-HighFieldSaturation cases, and a complete three-curve comparison requires successfully rerunning the simulation with Enormal removed.
