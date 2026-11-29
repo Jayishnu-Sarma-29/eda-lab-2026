@@ -1,0 +1,17 @@
+LTspice 26.1.1 for Windows
+Circuit: C:\Users\Jayis\OneDrive\Desktop\LTSpice Project\S1\S1_65nm.net
+Start Time: Sun Oct 25 19:37:42 2026
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 0.396 seconds.
+Total iterations: 4
+
+Files loaded:
+C:\Users\Jayis\OneDrive\Desktop\LTSpice Project\S1\S1_65nm.net
+C:\Users\Jayis\AppData\Local\LTspice\lib\cmp\standard.mos
+C:\Users\Jayis\OneDrive\Desktop\LTSpice Project\S1\65nm_bulk_organized.pm
+

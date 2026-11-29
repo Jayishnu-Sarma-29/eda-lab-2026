@@ -1,0 +1,20 @@
+LTspice 26.1.1 for Windows
+Circuit: C:\Users\Jayis\OneDrive\Desktop\LTSpice Project\S5\S5.2\S5_Parametric Variation.net
+Start Time: Mon Oct 26 12:13:07 2026
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+Warning: toxe, toxp and dtox all given and toxe != toxp + dtox; dtox ignored.
+Warning: toxe, toxp and dtox all given and toxe != toxp + dtox; dtox ignored.
+Total elapsed time: 0.674 seconds.
+Total iterations: 2206
+
+Files loaded:
+C:\Users\Jayis\OneDrive\Desktop\LTSpice Project\S5\S5.2\S5_Parametric Variation.net
+C:\Users\Jayis\AppData\Local\LTspice\lib\cmp\standard.mos
+C:\Users\Jayis\OneDrive\Desktop\LTSpice Project\S5\S5.2\65nm_bulk_organized0.pm
+C:\Users\Jayis\OneDrive\Desktop\LTSpice Project\S5\S5.2\65nm_bulk_organized1.pm
+C:\Users\Jayis\OneDrive\Desktop\LTSpice Project\S5\S5.2\65nm_bulk_organized2.pm
+

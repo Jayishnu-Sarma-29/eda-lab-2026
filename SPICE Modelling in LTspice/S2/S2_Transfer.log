@@ -1,0 +1,24 @@
+LTspice 26.1.1 for Windows
+Circuit: C:\Users\Jayis\OneDrive\Desktop\LTSpice Project\S2\S2_Transfer.net
+Start Time: Sun Oct 25 19:10:37 2026
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+Total elapsed time: 0.630 seconds.
+Total iterations: 2204
+
+Files loaded:
+C:\Users\Jayis\OneDrive\Desktop\LTSpice Project\S2\S2_Transfer.net
+C:\Users\Jayis\AppData\Local\LTspice\lib\cmp\standard.mos
+C:\Users\Jayis\OneDrive\Desktop\LTSpice Project\S2\65nm_bulk_organized.pm
+
+ion1: Id(M1)=0.00019390496891 at 1.1
+ion2: Id(M2)=0.00115229189396 at 1.1
+ioff1: Id(M1)=2.07162154098e-09 at 0
+ioff2: Id(M2)=6.69291111421e-08 at 0
+vthcc1: V(g)=0.269766699912 at 0.269766693132
+vthcc2: V(g)=0.133219088598 at 0.133219086843
+gmmax1: MAX(d(Id(M1)))=0.00047693902161 FROM 0 TO 1.1
+gmmax2: MAX(d(Id(M2)))=0.00151587300934 FROM 0 TO 1.1

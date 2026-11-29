@@ -1,0 +1,20 @@
+LTspice 26.1.1 for Windows
+Circuit: C:\Users\Jayis\OneDrive\Desktop\LTSpice Project\S3\S3_Output.net
+Start Time: Fri Oct 23 15:04:01 2026
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+.step vgs=0.3
+.step vgs=0.6
+.step vgs=0.9
+.step vgs=1.5
+Total elapsed time: 2.263 seconds.
+Total iterations: 2204
+
+Files loaded:
+C:\Users\Jayis\OneDrive\Desktop\LTSpice Project\S3\S3_Output.net
+C:\Users\Jayis\AppData\Local\LTspice\lib\cmp\standard.mos
+C:\Users\Jayis\OneDrive\Desktop\LTSpice Project\S3\65nm_bulk_organized.pm
+

@@ -1,0 +1,20 @@
+LTspice 26.1.1 for Windows
+Circuit: C:\Users\Jayis\OneDrive\Desktop\LTSpice Project\S6\S6_Approximate_Match.net
+Start Time: Mon Oct 26 17:32:08 2026
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+WARNING: Node n004 is floating.
+WARNING: Node n003 is floating.
+
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 0.341 seconds.
+Total iterations: 2641
+
+Files loaded:
+C:\Users\Jayis\OneDrive\Desktop\LTSpice Project\S6\S6_Approximate_Match.net
+C:\Users\Jayis\AppData\Local\LTspice\lib\cmp\standard.mos
+C:\Users\Jayis\OneDrive\Desktop\LTSpice Project\S6\65nm_bulk_organized.pm
+
