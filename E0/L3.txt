@@ -1,0 +1,7 @@
+Vm = 2.2449 V
+I_led = 4.24991 mA (calculated 4.318 mA)
+T_r = 5.09115 ns
+T_f = 0.55556 ns
+
+Vm         I_led       						 T_r          T_f
+2.2449 V   4.24991 mA (calculated 4.318 mA)  5.09115 ns   5.5556 ns

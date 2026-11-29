@@ -1,0 +1,2 @@
+Vm = 2.449 V
+No flat dead zone was observed around the transition region

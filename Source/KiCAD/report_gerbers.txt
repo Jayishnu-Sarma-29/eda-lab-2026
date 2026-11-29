@@ -1,0 +1,25 @@
+Info: X scale constrained.
+Info: Y scale constrained.
+Info: Output directory '/home/jayishnusarma/25EC01008/LAB 4/25EC01008_INV/gerbers' created.
+Plotted to '/home/jayishnusarma/25EC01008/LAB 4/25EC01008_INV/gerbers/25EC01008_INV-F_Cu.gbr'.
+Plotted to '/home/jayishnusarma/25EC01008/LAB 4/25EC01008_INV/gerbers/25EC01008_INV-B_Cu.gbr'.
+Plotted to '/home/jayishnusarma/25EC01008/LAB 4/25EC01008_INV/gerbers/25EC01008_INV-F_Paste.gbr'.
+Plotted to '/home/jayishnusarma/25EC01008/LAB 4/25EC01008_INV/gerbers/25EC01008_INV-B_Paste.gbr'.
+Plotted to '/home/jayishnusarma/25EC01008/LAB 4/25EC01008_INV/gerbers/25EC01008_INV-F_Silkscreen.gbr'.
+Plotted to '/home/jayishnusarma/25EC01008/LAB 4/25EC01008_INV/gerbers/25EC01008_INV-B_Silkscreen.gbr'.
+Plotted to '/home/jayishnusarma/25EC01008/LAB 4/25EC01008_INV/gerbers/25EC01008_INV-F_Mask.gbr'.
+Plotted to '/home/jayishnusarma/25EC01008/LAB 4/25EC01008_INV/gerbers/25EC01008_INV-B_Mask.gbr'.
+Plotted to '/home/jayishnusarma/25EC01008/LAB 4/25EC01008_INV/gerbers/25EC01008_INV-Edge_Cuts.gbr'.
+Created Gerber job file '/home/jayishnusarma/25EC01008/LAB 4/25EC01008_INV/gerbers/25EC01008_INV-job.gbrjob'.
+Plotted to '/home/jayishnusarma/25EC01008/LAB 4/25EC01008_INV/gerbers/25EC01008_INV-F_Cu.gbr'.
+Plotted to '/home/jayishnusarma/25EC01008/LAB 4/25EC01008_INV/gerbers/25EC01008_INV-B_Cu.gbr'.
+Plotted to '/home/jayishnusarma/25EC01008/LAB 4/25EC01008_INV/gerbers/25EC01008_INV-F_Paste.gbr'.
+Plotted to '/home/jayishnusarma/25EC01008/LAB 4/25EC01008_INV/gerbers/25EC01008_INV-B_Paste.gbr'.
+Plotted to '/home/jayishnusarma/25EC01008/LAB 4/25EC01008_INV/gerbers/25EC01008_INV-F_Silkscreen.gbr'.
+Plotted to '/home/jayishnusarma/25EC01008/LAB 4/25EC01008_INV/gerbers/25EC01008_INV-B_Silkscreen.gbr'.
+Plotted to '/home/jayishnusarma/25EC01008/LAB 4/25EC01008_INV/gerbers/25EC01008_INV-F_Mask.gbr'.
+Plotted to '/home/jayishnusarma/25EC01008/LAB 4/25EC01008_INV/gerbers/25EC01008_INV-B_Mask.gbr'.
+Plotted to '/home/jayishnusarma/25EC01008/LAB 4/25EC01008_INV/gerbers/25EC01008_INV-Edge_Cuts.gbr'.
+Created Gerber job file '/home/jayishnusarma/25EC01008/LAB 4/25EC01008_INV/gerbers/25EC01008_INV-job.gbrjob'.
+Info: Done.
+Info: Done.

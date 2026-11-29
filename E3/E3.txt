@@ -1,0 +1,11 @@
+The length of your +5V track from J1 to Q2 is 45.554 mm 
+Since, Width = 0.8 mm; Height = 35 µm; Resistivity = 1.68e-8 Ohm-m 
+Therefore Resistance = 0.02733 Ohm
+
+
+The chosen 0.8 mm power-track width gives a resistance 
+of approximately 27 mΩ over 45.554 mm, resulting in a 
+small voltage drop. Track width matters electrically 
+because increasing width reduces resistance, voltage 
+drop and power loss, making wider tracks preferable 
+for supply connections.

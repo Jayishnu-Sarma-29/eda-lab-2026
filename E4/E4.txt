@@ -1,0 +1,6 @@
+The PTH drill file (-PTH.drl) is one defensible answer. 
+The Gerber files may still allow the factory to inspect 
+the board dimensions and copper layers and quote a price, 
+but without the plated-through-hole drill information, 
+component holes and vias cannot be drilled correctly, 
+making the fabricated PCB unusable for assembly.

@@ -1,0 +1,22 @@
+LTspice 26.1.1 for Windows
+Circuit: C:\Users\Jayis\OneDrive\Desktop\LTspice exercise\Inverter.net
+Start Time: Sun Nov 15 13:31:48 2026
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+Instance "q2:M2": Length shorter than recommended for a level 1 MOSFET.
+C:\Users\Jayis\OneDrive\Desktop\LTspice exercise\Inverter.net(6): Missing value, assuming 0V @ DC.
+
+Vin N002 0
+^^^^^^^^^^
+Total elapsed time: 0.620 seconds.
+Total iterations: 1757
+
+Files loaded:
+C:\Users\Jayis\OneDrive\Desktop\LTspice exercise\Inverter.net
+C:\Users\Jayis\AppData\Local\LTspice\lib\cmp\standard.dio
+C:\Users\Jayis\OneDrive\Desktop\LTspice exercise\2N7000.nxp.lib
+C:\Users\Jayis\OneDrive\Desktop\LTspice exercise\BS250.philips.lib
+

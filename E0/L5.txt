@@ -1,0 +1,5 @@
+The 65 nm inverter uses integrated MOSFETs with smaller dimensions 
+and different threshold voltages and electrical characteristics than 
+the discrete 2N7000 and BS250 transistors. 
+These differences in transistor parameters and device characteristics 
+cause different switching thresholds and voltage-transfer curve shapes.

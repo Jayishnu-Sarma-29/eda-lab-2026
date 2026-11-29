@@ -1,0 +1,18 @@
+LTspice 26.1.1 for Windows
+Circuit: C:\Users\Jayis\OneDrive\Desktop\LTspice exercise\25EC01008_INV.net
+Start Time: Sun Nov 15 16:01:01 2026
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+Instance "q2:M2": Length shorter than recommended for a level 1 MOSFET.
+Total elapsed time: 0.261 seconds.
+Total iterations: 1757
+
+Files loaded:
+C:\Users\Jayis\OneDrive\Desktop\LTspice exercise\25EC01008_INV.net
+C:\Users\Jayis\AppData\Local\LTspice\lib\cmp\standard.dio
+C:\Users\Jayis\OneDrive\Desktop\LTspice exercise\2N7000.nxp.lib
+C:\Users\Jayis\OneDrive\Desktop\LTspice exercise\BS250.philips.lib
+

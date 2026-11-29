@@ -1,0 +1,6 @@
+PWR_FLAG is required because the screw-terminal connector does 
+not identify itself as a power source to KiCad ERC, so it 
+prevents power input pin not driven warnings. If 5 V comes 
+from an onboard regulator, its power-output pin is recognised 
+by ERC, so the +5 V PWR_FLAG is unnecessary; the GND flag may 
+still be needed.

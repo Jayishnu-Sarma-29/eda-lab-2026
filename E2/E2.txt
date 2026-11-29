@@ -1,0 +1,16 @@
+Transistor     Symbol Pin (1/2/3)      Datasheet Lead (1/2/3)
+Q1(2N7000)     Source/Gate/Drain       Source/Gate/Drain
+Q2(BS250)      Drain/Gate/Source       Drain/Gate/Source
+
+
+Both transistors agree with their datasheets: Q1 (2N7000) 
+has Source/Gate/Drain, and Q2 (BS250) has Drain/Gate/Source 
+for pins 1/2/3, respectively. Therefore, no correction is 
+required; if a mismatch occurred on a fabricated board, 
+it could be corrected by cutting the incorrect PCB tracks 
+and adding jumper wires, or by crossing/bending the component 
+leads to match the required connections.
+
+
+
+
